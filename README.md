@@ -11,6 +11,12 @@ I am building toward AI/ML and GenAI engineering, with a focus on practical proj
 
 ## Featured Projects
 
+### REX-AI
+
+A governed Windows CLI that checks AI explanations of a compiled fixture against Ghidra evidence and measured behavior. The project includes a reproducible 12-task benchmark, tested Windows release, and interactive recorded demo.
+
+[Repository](https://github.com/overhaulk/rex-ai) | [Browser demo](https://overhaulk.github.io/rex-ai/) | [Release](https://github.com/overhaulk/rex-ai/releases/tag/v0.1.0)
+
 ### Deepfake Detector With PyTorch
 
 Baseline computer vision project for real vs fake face-frame classification using PyTorch and transfer learning.
