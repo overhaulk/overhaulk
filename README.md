@@ -2,13 +2,18 @@
 
 ## About me
 
-I work across applied AI and Python backend engineering. I enjoy taking a model from an experiment to a working API, then testing how it behaves on unfamiliar data.
+I build AI applications and the Python services behind them. I enjoy the whole engineering cycle, from choosing a simple baseline to serving a model through an API and testing it on unfamiliar data. I’m especially interested in how language models find evidence, choose tools, and act within a user’s permissions.
 
-- **Machine learning & deep learning** — model evaluation, anomaly detection, transformers, and computer vision.
-- **Generative AI & LLM applications** — retrieval-augmented generation (RAG), agentic AI workflows, and tool integration through the Model Context Protocol (MCP).
-- **Backend engineering** — API design, access control, and automated testing for AI services.
+**Core skills** &nbsp; Machine learning · Deep learning · Generative AI · LLM applications · RAG · Agentic AI · MCP · Python backend engineering
 
-**Core tools** &nbsp; Python · PyTorch · scikit-learn · FastAPI · SQLite · Docker
+**Core tools** &nbsp; Python · PyTorch · scikit-learn · NumPy · FastAPI · Pydantic · SQLite · FAISS · ONNX Runtime · Docker · GitHub Actions
+
+| Area | How I work |
+| --- | --- |
+| **Retrieval-augmented generation (RAG)** | I compare lexical and embedding-based search, trace retrieved passages to their sources, and measure whether the right evidence appears in the top results. |
+| **Agentic AI and MCP** | I connect assistants to typed tools through the Model Context Protocol. I design workflows with scoped permissions, human approval for sensitive actions, and an audit trail that explains each decision. |
+| **Machine learning and deep learning** | I work with anomaly detection, transformer text classifiers, and object detection. I compare models with simple baselines and examine false alarms, missed cases, and overlap between training and test data. |
+| **Python backend and ML deployment** | I build authenticated APIs, validate inputs, serve local inference, and package services with Docker. I use integration tests to check the full path from a request to its recorded outcome. |
 
 ## Featured engineering projects
 
