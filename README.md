@@ -1,10 +1,12 @@
-# Harsh Vardhan
+![Harsh Vardhan — Applied AI Engineering](https://raw.githubusercontent.com/overhaulk/overhaulk/main/docs/art/profile-heading.svg)
 
-I build applied AI systems and test where they break. My work spans agent permissions, program analysis, retrieval, and computer vision. I use Python, PyTorch, FastAPI, and Docker to turn experiments into tools people can run and inspect.
+I build tools that make AI systems easier to audit. In **SentinelAI**, a reviewer can trace a blocked email to the exact policy that stopped it. In **REX-AI**, a reviewer can check an AI explanation against what a compiled program actually does.
 
-## Selected work
+My machine learning work follows the same approach: I measure which documents a retrieval system finds and how a vision model performs on a different set of roads.
 
-Select an animated diagram to explore its example step by step.
+**Core tools** &nbsp; Python · PyTorch · FastAPI · Docker
+
+## Featured engineering projects
 
 [![SentinelAI — see the policy gateway](https://raw.githubusercontent.com/overhaulk/overhaulk/main/docs/art/SentinelAI.svg)](https://overhaulk.github.io/overhaulk/#SentinelAI)
 
