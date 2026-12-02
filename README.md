@@ -4,7 +4,9 @@ I build applied AI systems and test where they break. My work spans agent permis
 
 ## Selected work
 
-[![SentinelAI — see the policy gateway](https://raw.githubusercontent.com/overhaulk/overhaulk/main/projects/SentinelAI.svg)](https://github.com/overhaulk/SentinelAI)
+Select an animated diagram to explore its example step by step.
+
+[![SentinelAI — see the policy gateway](https://raw.githubusercontent.com/overhaulk/overhaulk/main/docs/art/SentinelAI.svg)](https://overhaulk.github.io/overhaulk/#SentinelAI)
 
 <details>
 <summary><strong>Trace a blocked send</strong></summary>
@@ -15,7 +17,7 @@ A support agent can read an assigned order and still be denied permission to sen
 
 </details>
 
-[![rex-ai — compare the shipping boundary](https://raw.githubusercontent.com/overhaulk/overhaulk/main/projects/rex-ai.svg)](https://github.com/overhaulk/rex-ai)
+[![rex-ai — compare the shipping boundary](https://raw.githubusercontent.com/overhaulk/overhaulk/main/docs/art/rex-ai.svg)](https://overhaulk.github.io/overhaulk/#rex-ai)
 
 <details>
 <summary><strong>Inspect the boundary case</strong></summary>
@@ -26,7 +28,7 @@ In the bundled fixture, $49.99 incurs a $5.99 shipping fee and $50.00 ships free
 
 </details>
 
-[![rag-aiml-assistant-evals — inspect the retrieval benchmark](https://raw.githubusercontent.com/overhaulk/overhaulk/main/projects/rag-aiml-assistant-evals.svg)](https://github.com/overhaulk/rag-aiml-assistant-evals)
+[![rag-aiml-assistant-evals — inspect the retrieval benchmark](https://raw.githubusercontent.com/overhaulk/overhaulk/main/docs/art/rag-aiml-assistant-evals.svg)](https://overhaulk.github.io/overhaulk/#rag-aiml-assistant-evals)
 
 <details>
 <summary><strong>Explore a retrieval result</strong></summary>
@@ -37,7 +39,7 @@ The lexical baseline retrieves the expected source in its top three for 10 of 12
 
 </details>
 
-[![road-damage-detection-mlops — compare the two evaluations](https://raw.githubusercontent.com/overhaulk/overhaulk/main/projects/road-damage-detection-mlops.svg)](https://github.com/overhaulk/road-damage-detection-mlops)
+[![road-damage-detection-mlops — compare the two evaluations](https://raw.githubusercontent.com/overhaulk/overhaulk/main/docs/art/road-damage-detection-mlops.svg)](https://overhaulk.github.io/overhaulk/#road-damage-detection-mlops)
 
 <details>
 <summary><strong>Compare the evaluation settings</strong></summary>
