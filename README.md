@@ -1,10 +1,14 @@
 ![Harsh Vardhan — Applied AI Engineering](https://raw.githubusercontent.com/overhaulk/overhaulk/main/docs/art/profile-heading.svg)
 
-I build tools that make AI systems easier to audit. In **SentinelAI**, a reviewer can trace a blocked email to the exact policy that stopped it. In **REX-AI**, a reviewer can check an AI explanation against what a compiled program actually does.
+## About me
 
-My machine learning work follows the same approach: I measure which documents a retrieval system finds and how a vision model performs on a different set of roads.
+I work across applied AI and Python backend engineering. I enjoy taking a model from an experiment to a working API, then testing how it behaves on unfamiliar data.
 
-**Core tools** &nbsp; Python · PyTorch · FastAPI · Docker
+- **Machine learning & deep learning** — model evaluation, anomaly detection, transformers, and computer vision.
+- **Generative AI & LLM applications** — retrieval-augmented generation (RAG), agentic AI workflows, and tool integration through the Model Context Protocol (MCP).
+- **Backend engineering** — API design, access control, and automated testing for AI services.
+
+**Core tools** &nbsp; Python · PyTorch · scikit-learn · FastAPI · SQLite · Docker
 
 ## Featured engineering projects
 
