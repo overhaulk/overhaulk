@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 148" role="img" aria-labelledby="title">
+<title id="title">Road damage detection — compare the two evaluations</title>
+<rect width="748" height="148" rx="14" fill="#121c2a"/>
+<path d="M22 26v96" stroke="#f6a4b9" stroke-width="3"/>
+<g font-family="system-ui,Segoe UI,sans-serif">
+<text x="43" y="45" fill="#f6a4b9" font-size="12" font-weight="700" letter-spacing="2">COMPUTER VISION</text>
+<text x="41" y="86" fill="#f4f7fa" font-size="31" font-weight="650">Road damage detection</text>
+<text x="43" y="117" fill="#c1cdd7" font-size="16" >YOLOv8n · FastAPI · Docker</text>
+<text x="475" y="39" fill="#f4f7fa" font-size="15" >Historical split</text><text x="705" y="39" fill="#f6a4b9" font-size="15" text-anchor="end">0.8141</text><rect x="475" y="49" width="230" height="7" rx="3" fill="#354150"/><rect x="475" y="49" width="187" height="7" rx="3" fill="#f6a4b9"/><text x="475" y="85" fill="#f4f7fa" font-size="15" >External trial</text><text x="705" y="85" fill="#f6a4b9" font-size="15" text-anchor="end">0.0000</text><rect x="475" y="96" width="230" height="7" rx="3" fill="#354150"/><text x="475" y="127" fill="#bbcad8" font-size="13" >mAP50 · separate training runs</text>
+</g></svg>

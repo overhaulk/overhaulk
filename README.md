@@ -1,16 +1,53 @@
 # Harsh Vardhan
 
-I build applied AI systems and evaluate how they behave. My current projects cover source-linked retrieval, computer vision, and governed local agents.
+I build applied AI systems and test where they break. My work spans agent permissions, program analysis, retrieval, and computer vision. I use Python, PyTorch, FastAPI, and Docker to turn experiments into tools people can run and inspect.
 
-## Featured projects
+## Selected work
 
-| Project | What to look at |
-| --- | --- |
-| **[Source-linked AI/ML Retrieval](https://github.com/overhaulk/rag-aiml-assistant-evals)** | Source-linked retrieval over a public corpus, with a FastAPI service and a 12-question evaluation. The lexical baseline finds the expected source for 10 of 12 questions at top three. [Evaluation demo](https://overhaulk.github.io/rag-aiml-assistant-evals/) |
-| **[Road Damage Detection](https://github.com/overhaulk/road-damage-detection-mlops)** | YOLOv8n pothole detection with dataset validation and a local inference API. The split audit flags five test images as visually close to training examples. [Recorded evaluation](https://overhaulk.github.io/road-damage-detection-mlops/) |
-| **[REX-AI](https://github.com/overhaulk/rex-ai)** | A governed Windows agent that checks a compiled fixture against Ghidra evidence and measured behavior. Includes checkpoint recovery and a 12-task tool-selection benchmark. [Browser demo](https://overhaulk.github.io/rex-ai/) · [Windows release](https://github.com/overhaulk/rex-ai/releases/tag/v0.1.0) |
-| **[Fingerprint Attendance and Risk Modelling](https://github.com/overhaulk/attendance-risk-iot)** | IIoT team prototype connecting an ESP32 and fingerprint sensor to attendance reporting. The dashboard uses synthetic course registers. Its PyTorch experiment learns rule-generated labels. |
+[![SentinelAI — see the policy gateway](https://raw.githubusercontent.com/overhaulk/overhaulk/main/projects/SentinelAI.svg)](https://github.com/overhaulk/SentinelAI)
 
-I work mainly with Python, PyTorch, FastAPI, and Docker. I use evaluation reports to show what passed, where a baseline missed, and which conclusions the data supports.
+<details>
+<summary><strong>Trace a blocked send</strong></summary>
 
-[Evaluation case study · Why 112 deepfake test frames amounted to two source sequences](https://github.com/overhaulk/deepfake-detector-pytorch)
+A support agent can read an assigned order and still be denied permission to send its contents. SentinelAI checks the recipient and proposed action, then records the rule and decision. The demo uses a simulated Gmail outbox.
+
+[Run the walkthrough](https://github.com/overhaulk/SentinelAI#quick-start) · [Connect a client](https://github.com/overhaulk/SentinelAI/blob/main/docs/clients.md) · [Repository](https://github.com/overhaulk/SentinelAI)
+
+</details>
+
+[![rex-ai — compare the shipping boundary](https://raw.githubusercontent.com/overhaulk/overhaulk/main/projects/rex-ai.svg)](https://github.com/overhaulk/rex-ai)
+
+<details>
+<summary><strong>Inspect the boundary case</strong></summary>
+
+In the bundled fixture, $49.99 incurs a $5.99 shipping fee and $50.00 ships free. The Windows CLI checks the inferred rule against measured program output. The browser demo lets you switch between the underlying observations.
+
+[Open evidence explorer](https://overhaulk.github.io/rex-ai/) · [Read sample report](https://github.com/overhaulk/rex-ai/blob/main/examples/shipping-v2/report.md) · [Repository](https://github.com/overhaulk/rex-ai)
+
+</details>
+
+[![rag-aiml-assistant-evals — inspect the retrieval benchmark](https://raw.githubusercontent.com/overhaulk/overhaulk/main/projects/rag-aiml-assistant-evals.svg)](https://github.com/overhaulk/rag-aiml-assistant-evals)
+
+<details>
+<summary><strong>Explore a retrieval result</strong></summary>
+
+The lexical baseline retrieves the expected source in its top three for 10 of 12 labeled questions. Each result links to a paragraph, so you can inspect both successful matches and the two misses.
+
+[Explore the 12 questions](https://overhaulk.github.io/rag-aiml-assistant-evals/) · [Read evaluation notes](https://github.com/overhaulk/rag-aiml-assistant-evals/blob/main/EVALUATION.md) · [Repository](https://github.com/overhaulk/rag-aiml-assistant-evals)
+
+</details>
+
+[![road-damage-detection-mlops — compare the two evaluations](https://raw.githubusercontent.com/overhaulk/overhaulk/main/projects/road-damage-detection-mlops.svg)](https://github.com/overhaulk/road-damage-detection-mlops)
+
+<details>
+<summary><strong>Compare the evaluation settings</strong></summary>
+
+The historical notebook reports 0.8141 mAP50 on its test split. A separately trained, small model scored 0 on 22 external frames. Training conditions and image sources differ, so the gap cannot be attributed to a single cause.
+
+[Inspect the evaluation](https://overhaulk.github.io/road-damage-detection-mlops/) · [Read the split audit](https://github.com/overhaulk/road-damage-detection-mlops/blob/main/evaluation/visual-overlap.json) · [Repository](https://github.com/overhaulk/road-damage-detection-mlops)
+
+</details>
+
+## More work
+
+[Fingerprint attendance and risk modelling](https://github.com/overhaulk/attendance-risk-iot) · [Case study: what 112 deepfake test frames represent](https://github.com/overhaulk/deepfake-detector-pytorch)

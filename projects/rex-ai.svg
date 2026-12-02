@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 148" role="img" aria-labelledby="title">
+<title id="title">REX-AI — compare the shipping boundary</title>
+<rect width="748" height="148" rx="14" fill="#121c2a"/>
+<path d="M22 26v96" stroke="#ffbe78" stroke-width="3"/>
+<g font-family="system-ui,Segoe UI,sans-serif">
+<text x="43" y="45" fill="#ffbe78" font-size="12" font-weight="700" letter-spacing="2">PROGRAM ANALYSIS</text>
+<text x="41" y="86" fill="#f4f7fa" font-size="31" font-weight="650">REX-AI</text>
+<text x="43" y="117" fill="#c1cdd7" font-size="16" >Ghidra · Python · Windows</text>
+<path d="M482 92h102V47h135" fill="none" stroke="#ffbe78" stroke-width="4"/><circle cx="558" cy="92" r="5" fill="#ffbe78"/><circle cx="584" cy="47" r="5" fill="#ffbe78"/><text x="486" y="117" fill="#f4f7fa" font-size="16" >$49.99</text><text x="593" y="37" fill="#f4f7fa" font-size="16" >$50.00</text><text x="613" y="72" fill="#ffbe78" font-size="15" >Free shipping</text>
+</g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 148" role="img" aria-labelledby="title">
+<title id="title">Source-linked retrieval — inspect the retrieval benchmark</title>
+<rect width="748" height="148" rx="14" fill="#121c2a"/>
+<path d="M22 26v96" stroke="#9cbcff" stroke-width="3"/>
+<g font-family="system-ui,Segoe UI,sans-serif">
+<text x="43" y="45" fill="#9cbcff" font-size="12" font-weight="700" letter-spacing="2">RETRIEVAL EVALUATION</text>
+<text x="41" y="86" fill="#f4f7fa" font-size="31" font-weight="650">Source-linked retrieval</text>
+<text x="43" y="117" fill="#c1cdd7" font-size="16" >TF-IDF · FastAPI · FAISS</text>
+<text x="498" y="39" fill="#f4f7fa" font-size="16" >Expected source in top 3</text><rect x="498" y="53" width="25" height="17" rx="3" fill="#9cbcff" stroke="#9cbcff"/><rect x="531" y="53" width="25" height="17" rx="3" fill="#9cbcff" stroke="#9cbcff"/><rect x="564" y="53" width="25" height="17" rx="3" fill="#9cbcff" stroke="#9cbcff"/><rect x="597" y="53" width="25" height="17" rx="3" fill="#9cbcff" stroke="#9cbcff"/><rect x="630" y="53" width="25" height="17" rx="3" fill="#9cbcff" stroke="#9cbcff"/><rect x="663" y="53" width="25" height="17" rx="3" fill="#9cbcff" stroke="#9cbcff"/><rect x="498" y="79" width="25" height="17" rx="3" fill="#9cbcff" stroke="#9cbcff"/><rect x="531" y="79" width="25" height="17" rx="3" fill="#9cbcff" stroke="#9cbcff"/><rect x="564" y="79" width="25" height="17" rx="3" fill="#9cbcff" stroke="#9cbcff"/><rect x="597" y="79" width="25" height="17" rx="3" fill="#9cbcff" stroke="#9cbcff"/><rect x="630" y="79" width="25" height="17" rx="3" fill="#121c2a" stroke="#9cbcff"/><rect x="663" y="79" width="25" height="17" rx="3" fill="#121c2a" stroke="#9cbcff"/><text x="498" y="120" fill="#9cbcff" font-size="15" >10 of 12 questions</text>
+</g></svg>
